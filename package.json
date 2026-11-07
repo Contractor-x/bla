@@ -58,8 +58,8 @@
     "node": "^22.23.4 || >=24.0.0"
   },
   "scripts": {
-    "build": "node scripts/sync-version.mjs && tsc -p tsconfig.build.json && chmod +x dist/cli.js",
-    "dev": "tsx src/cli.ts",
+    "build": "node init && node scripts/sync-version.mjs && tsc -p tsconfig.build.json && chmod +x dist/cli.js",
+    "dev": "node init && tsx src/cli.ts",
     "pretest": "npm run build",
     "test": "vitest run",
     "test:watch": "vitest",

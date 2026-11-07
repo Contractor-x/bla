@@ -4,8 +4,6 @@ coverage/
 *.tsbuildinfo
 .DS_Store
 *.log
-.env
-.env.*
 tmp/
 .bla-cache/
 
@@ -27,3 +25,4 @@ challenge/v7/.fixture/
 
 # CrackMe v8 fixture builds
 challenge/v8/.fixture/
+config.bat
