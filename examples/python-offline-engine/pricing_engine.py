@@ -8,6 +8,8 @@
 from __future__ import annotations
 
 
+
+
 def calculate_dynamic_quote(base_units: int, volatility_bps: int, tier_multiplier: int) -> int:
     """Computes proprietary offline derivatives pricing quote."""
     spread = (base_units * volatility_bps) // 10_000
